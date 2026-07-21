@@ -2,8 +2,7 @@ package models4ads
 
 import (
 	"fmt"
-	"github.com/dal-go/dalgo/dal"
-	"github.com/dal-go/dalgo/record"
+	dalrecord "github.com/dal-go/record"
 	"github.com/sneat-co/advertus/backend/const4ads"
 	"github.com/strongo/strongoapp/with"
 	"github.com/strongo/validation"
@@ -127,20 +126,20 @@ func (v AdDbo) Validate() error {
 	return v.AdBaseDbo.Validate()
 }
 
-type AdEntry = record.DataWithID[string, *AdDbo]
+type AdEntry = dalrecord.DataWithID[string, *AdDbo]
 
-func NewAdvertusExtKey() *dal.Key { return dal.NewKeyWithID("ext", const4ads.ExtensionID) }
+func NewAdvertusExtKey() *dalrecord.Key { return dalrecord.NewKeyWithID("ext", const4ads.ExtensionID) }
 func NewAdEntry(id string, dbo *AdDbo) AdEntry {
 	if dbo == nil {
 		dbo = new(AdDbo)
 	}
-	return record.NewDataWithID(id, dal.NewKeyWithParentAndID(NewAdvertusExtKey(), AdsCollectionName, id), dbo)
+	return dalrecord.NewDataWithID(id, dalrecord.NewKeyWithParentAndID(NewAdvertusExtKey(), AdsCollectionName, id), dbo)
 }
-func NewAdEntryWithIncompleteKey(parent *dal.Key, dbo *AdDbo) AdEntry {
+func NewAdEntryWithIncompleteKey(parent *dalrecord.Key, dbo *AdDbo) AdEntry {
 	if dbo == nil {
 		dbo = new(AdDbo)
 	}
-	return record.NewDataWithID("", dal.NewIncompleteKey(AdsCollectionName, reflect.String, parent), dbo)
+	return dalrecord.NewDataWithID("", dalrecord.NewIncompleteKey(AdsCollectionName, reflect.String, parent), dbo)
 }
 
 type AdDraftDbo struct {
@@ -161,13 +160,13 @@ func (v AdDraftDbo) Validate() error {
 	return nil
 }
 
-type AdDraftEntry = record.DataWithID[string, *AdDraftDbo]
+type AdDraftEntry = dalrecord.DataWithID[string, *AdDraftDbo]
 
-func NewAdDraftEntry(parent *dal.Key, dbo *AdDraftDbo) AdDraftEntry {
+func NewAdDraftEntry(parent *dalrecord.Key, dbo *AdDraftDbo) AdDraftEntry {
 	if dbo == nil {
 		dbo = new(AdDraftDbo)
 	}
-	return record.NewDataWithID("", dal.NewIncompleteKey(AdsCollectionName, reflect.String, parent), dbo)
+	return dalrecord.NewDataWithID("", dalrecord.NewIncompleteKey(AdsCollectionName, reflect.String, parent), dbo)
 }
 func NewAdEntryFromDraft(draft AdDraftEntry, target string) AdEntry {
 	dbo := &AdDbo{AdBaseDbo: draft.Data.AdBaseDbo, Status: draft.Data.Status, Country: draft.Data.Country, SubmittedAt: draft.Data.SubmittedAt, Target: target}
