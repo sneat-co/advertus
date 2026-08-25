@@ -1,6 +1,6 @@
 module github.com/sneat-co/advertus/backend
 
-go 1.26.1
+go 1.27.0
 
 require (
 	github.com/dal-go/record v0.1.0
