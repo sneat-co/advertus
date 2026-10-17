@@ -11,6 +11,4 @@ jobs:
       - uses: actions/setup-go@v6
         with: {go-version: '1.27.0'}
       - run: cd backend && go test ./... -coverprofile=coverage.out
-      # New repositories start with a ratcheted floor. Raise this as the
-      # extracted model suite grows; the moderation application port is 70%.
-      - run: cd backend && test "$(go tool cover -func=coverage.out | awk '/total:/ {gsub("%", "", $3); print int($3)}')" -ge 15
+      - run: cd backend && test "$(go tool cover -func=coverage.out | awk '/total:/ {gsub("%", "", $3); print int($3)}')" -ge 100
