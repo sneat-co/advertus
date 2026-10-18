@@ -1,14 +1,25 @@
 name: CI
+
 on:
   push:
     branches: [main]
   pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v6
-        with: {go-version: '1.27.0'}
-      - run: cd backend && go test ./... -coverprofile=coverage.out
-      - run: cd backend && test "$(go tool cover -func=coverage.out | awk '/total:/ {gsub("%", "", $3); print int($3)}')" -ge 100
+  backend:
+    uses: strongo/cicd/.github/workflows/workflow.yml@main
+    permissions:
+      contents: write
+    secrets:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    with:
+      working_directory: backend
+      disable-version-bumping: true
+      min_test_coverage_percent: 100
