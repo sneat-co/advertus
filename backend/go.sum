@@ -10,9 +10,15 @@ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
 github.com/strongo/slice v0.3.5 h1:8qbn5ll6DBf0eIZ2KtQm1xbmKOr5+FgXZIShz3Qg5to=
 github.com/strongo/slice v0.3.5/go.mod h1:Tymvuhp8oV6T4vswWR4F/JmGFxOcMWFTM5qp0WlV0sk=
+github.com/strongo/slice v0.3.14 h1:eEBTkfLbEilgOixoB1coXAecTBMp77oq7d/QnVp1CRk=
+github.com/strongo/slice v0.3.14/go.mod h1:8Dv0d8hNhJ7uL73H1SEn9Pu5fEkA89UHIdh0ydwy/0c=
 github.com/strongo/strongoapp v0.31.48 h1:okboOhCYj9b0GKwhdYNZxaGcGkNjn2zIcfSuVRrHqc4=
 github.com/strongo/strongoapp v0.31.48/go.mod h1:cGuapHQAWUyahamwTYXrTs9HrI1cwcIiQW8CpR546Wk=
+github.com/strongo/strongoapp v0.31.72 h1:cQ2OCJAL+hxslzvpVFSDwwlpOtOVAU335K/QQjG9bQQ=
+github.com/strongo/strongoapp v0.31.72/go.mod h1:zxq/gbjJcSigIJXTjI6Trq1Ct2SgZl8Y44k6LZwwez8=
 github.com/strongo/validation v0.0.10 h1:DDydmPl6O8YmRmSEtz7VimX6k0Q3Vs1CsUEWqtZg9oc=
 github.com/strongo/validation v0.0.10/go.mod h1:YUwoPEItLJd/Bc9X1OCUm03ofhvm3kwZvuihU7/jz58=
+github.com/strongo/validation v0.0.17 h1:xIYI58B+82ai7vBJc4wKpj2KLDFC9L/PpkzmSZHHRzU=
+github.com/strongo/validation v0.0.17/go.mod h1:95QitYgp3A+Yq5p5dpylCgFi6nglCIkUcF8pC7Xh3qw=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
