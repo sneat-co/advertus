@@ -20,6 +20,8 @@ github.com/strongo/strongoapp v0.31.72 h1:cQ2OCJAL+hxslzvpVFSDwwlpOtOVAU335K/QQj
 github.com/strongo/strongoapp v0.31.72/go.mod h1:zxq/gbjJcSigIJXTjI6Trq1Ct2SgZl8Y44k6LZwwez8=
 github.com/strongo/strongoapp v0.31.73 h1:jGGOtAsWIQRI0E4/1JvJSTMR6IY530H3AZ/h4xQ1fBw=
 github.com/strongo/strongoapp v0.31.73/go.mod h1:0Ltjf42dz/iiOCu6fy0+NhElC4vP6WUWkf8NXTpZWms=
+github.com/strongo/strongoapp v0.31.74 h1:sDC4AdcE0cPlTrwUMCACaA9UmjwEghddz4GJMaOxkag=
+github.com/strongo/strongoapp v0.31.74/go.mod h1:y+O27BZplOl2wUd0778tM9NxJyqz6BsaCi51IBrUO1I=
 github.com/strongo/validation v0.0.10 h1:DDydmPl6O8YmRmSEtz7VimX6k0Q3Vs1CsUEWqtZg9oc=
 github.com/strongo/validation v0.0.10/go.mod h1:YUwoPEItLJd/Bc9X1OCUm03ofhvm3kwZvuihU7/jz58=
 github.com/strongo/validation v0.0.17 h1:xIYI58B+82ai7vBJc4wKpj2KLDFC9L/PpkzmSZHHRzU=
