@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/dal-go/record v0.1.5
 	github.com/strongo/strongoapp v0.31.76
-	github.com/strongo/validation v0.0.19
+	github.com/strongo/validation v0.0.20
 )
 
 require github.com/strongo/slice v0.3.16 // indirect
